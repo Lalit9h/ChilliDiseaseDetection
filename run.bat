@@ -1,0 +1,2 @@
+python ChilliDiseaseDetection1.py
+pause
